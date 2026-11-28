@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" /><title>ADS channel intro</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=Newsreader:ital,wght@0,500;1,500&display=swap" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+:root{--ink:#0B0A08;--cream:#F4EEDF;--gold:#C9A04A;--gold2:#E0B85A}
+*{box-sizing:border-box}
+body{margin:0;background:#000;font-family:Inter,system-ui,sans-serif;color:var(--cream)}
+#root{position:relative;width:1920px;height:1080px;overflow:hidden;background:var(--ink)}
+.glow{position:absolute;border-radius:50%;filter:blur(120px)}
+#g1{width:1200px;height:800px;left:-300px;top:500px;background:radial-gradient(circle,#8A6A25,rgba(138,106,37,0) 70%);opacity:.5}
+#g2{width:1000px;height:700px;left:1100px;top:-300px;background:radial-gradient(circle,#5E4818,rgba(94,72,24,0) 70%);opacity:.55}
+.grid{position:absolute;inset:0;background-image:radial-gradient(rgba(224,184,90,.16) 2px,transparent 2.5px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse 60% 55% at 50% 50%,#000,transparent);mask-image:radial-gradient(ellipse 60% 55% at 50% 50%,#000,transparent)}
+.sc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.kick{font-weight:800;letter-spacing:.3em;font-size:34px;color:var(--gold);text-transform:uppercase}
+.big{font-weight:900;font-size:300px;line-height:1;letter-spacing:-.02em;color:var(--cream)}
+.big span{color:var(--gold2);text-shadow:0 0 30px rgba(224,184,90,.55),0 0 90px rgba(201,160,74,.35)}
+.sub{font-family:Newsreader,Georgia,serif;font-style:italic;font-size:78px;color:var(--cream);margin-top:18px}
+.line{width:520px;height:6px;background:var(--gold);border-radius:3px;margin-top:34px;transform-origin:left}
+#logo{width:360px;height:360px;border-radius:72px;box-shadow:0 0 90px rgba(201,160,74,.5)}
+#brand{font-weight:900;font-size:110px;letter-spacing:.06em;margin-top:44px}
+#brand b{color:var(--gold2);font-weight:900}
+#tag{font-family:Newsreader,Georgia,serif;font-style:italic;font-size:56px;color:var(--gold2);margin-top:18px}
+.dots{display:flex;gap:26px;margin-top:50px}
+.dot{width:70px;height:70px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#F3D58A,#B8892F);box-shadow:0 0 28px rgba(224,184,90,.6)}
+#url{font-weight:800;font-size:64px;letter-spacing:.04em;margin-top:34px;padding:18px 54px;border:3px solid var(--gold);border-radius:60px;background:linear-gradient(180deg,#2A2214,#120F09)}
+#cta{font-weight:900;font-size:150px;letter-spacing:-.01em}
+#cta i{font-family:Newsreader,Georgia,serif;color:var(--gold2);font-weight:500}
+.ring{position:absolute;border:3px solid rgba(201,160,74,.5);border-radius:50%}
+</style></head><body>
+<div id="root" data-composition-id="main" data-width="1920" data-height="1080" data-duration="19">
+<div class="glow" id="g1"></div><div class="glow" id="g2"></div><div class="grid" id="grid"></div>
+
+<!-- 1 brand -->
+<div class="sc" id="s1">
+  <div class="ring" id="r1" style="width:520px;height:520px;left:700px;top:160px"></div>
+  <img id="logo" src="assets/logo.png" />
+  <div id="brand">AI DIGITAL <b>SOCIETY</b></div>
+  <div id="tag">real online business, made simple</div>
+</div>
+
+<!-- 2 years -->
+<div class="sc" id="s2">
+  <div class="kick" id="k2">Full time. No job since.</div>
+  <div class="big" id="b2"><span id="n2">0</span><span>+</span></div>
+  <div class="sub" id="u2">years running my own businesses</div>
+  <div class="line" id="l2"></div>
+</div>
+
+<!-- 3 products -->
+<div class="sc" id="s3">
+  <div class="kick" id="k3">Real numbers</div>
+  <div class="big" id="b3"><span id="n3">0</span><span>+</span></div>
+  <div class="sub" id="u3">products sold</div>
+  <div class="line" id="l3"></div>
+</div>
+
+<!-- 4 affiliate -->
+<div class="sc" id="s4">
+  <div class="kick" id="k4">As an affiliate</div>
+  <div class="big" id="b4"><span>TOP </span><span id="n4">0</span><span>%</span></div>
+  <div class="sub" id="u4">of affiliates worldwide</div>
+  <div class="line" id="l4"></div>
+</div>
+
+<!-- 5 community -->
+<div class="sc" id="s5">
+  <div class="kick" id="k5">My Facebook community</div>
+  <div class="big" id="b5"><span id="n5">0</span><span>K</span></div>
+  <div class="sub" id="u5">people, and growing</div>
+  <div class="line" id="l5"></div>
+</div>
+
+<!-- 6 helpers -->
+<div class="sc" id="s6">
+  <div class="kick" id="k6">My team</div>
+  <div class="big" id="b6"><span id="n6">0</span></div>
+  <div class="sub" id="u6">AI helpers working for me</div>
+  <div class="dots" id="dots"></div>
+</div>
+
+<!-- 7 cta -->
+<div class="sc" id="s7">
+  <div id="cta">Let's build <i>yours.</i></div>
+  <div id="url">aidigitalsociety.com</div>
+</div>
+</div>
+
+<script>
+window.__timelines = window.__timelines || {};
+const dots = document.getElementById('dots');
+for (let i=0;i<13;i++){const d=document.createElement('div');d.className='dot';dots.appendChild(d);}
+const tl = gsap.timeline({ paused: true });
+const scenes=['s1','s2','s3','s4','s5','s6','s7'];
+const T=[0,3,6,9,12,15,17.4]; // start times; last ends at 19
+scenes.forEach((s,i)=>{ tl.set('#'+s,{autoAlpha:0},0); });
+function inout(id,a,b,last){
+  tl.set('#'+id,{autoAlpha:1},a);
+  if(!last) tl.set('#'+id,{autoAlpha:0},b);
+}
+scenes.forEach((s,i)=>inout(s,T[i],T[i+1]||19,i===scenes.length-1));
+// background drift
+tl.fromTo('#g1',{x:-100,y:60},{x:200,y:-80,duration:19,ease:'none'},0);
+tl.fromTo('#g2',{x:100},{x:-250,duration:19,ease:'none'},0);
+tl.fromTo('#grid',{scale:1.15},{scale:1,duration:19,ease:'none'},0);
+
+// scene 1
+tl.from('#logo',{scale:.3,rotation:-14,opacity:0,duration:.9,ease:'back.out(1.6)'},.15);
+tl.fromTo('#r1',{scale:.4,opacity:.9},{scale:1.7,opacity:0,duration:1.4,ease:'power2.out'},.4);
+tl.from('#brand',{y:60,opacity:0,duration:.7,ease:'power3.out'},.8);
+tl.from('#tag',{y:30,opacity:0,duration:.7,ease:'power2.out'},1.5);
+tl.to('#s1',{scale:1.04,duration:3,ease:'none'},0);
+
+function stat(n,numId,end,start,dur){
+  const o={v:0};
+  tl.from('#k'+n,{y:-30,opacity:0,duration:.5,ease:'power2.out'},start);
+  tl.from('#b'+n,{scale:.7,opacity:0,duration:.6,ease:'back.out(1.5)'},start+.1);
+  tl.to(o,{v:end,duration:dur,ease:'power2.out',onUpdate:()=>{document.getElementById(numId).textContent=Math.round(o.v).toLocaleString('en-US');}},start+.15);
+  tl.from('#u'+n,{y:40,opacity:0,duration:.6,ease:'power2.out'},start+.8);
+  if(document.getElementById('l'+n)) tl.from('#l'+n,{scaleX:0,duration:.7,ease:'power3.out'},start+1.1);
+  tl.to('#s'+n,{scale:1.05,duration:3,ease:'none'},start);
+  tl.to('#s'+n,{opacity:0,y:-30,duration:.3,ease:'power1.in'},start+2.65);
+}
+stat(2,'n2',17,3,1.4);
+stat(3,'n3',30000,6,1.6);
+stat(4,'n4',3,9,1.0);
+stat(5,'n5',140,12,1.5);
+stat(6,'n6',13,15,1.0);
+tl.from('.dot',{scale:0,opacity:0,duration:.35,ease:'back.out(2)',stagger:.08},15.6);
+tl.to('#s6',{opacity:0,duration:.3},17.1);
+// fix: scene fade tweens use opacity; make autoAlpha visible again
+// scene 7
+tl.from('#cta',{y:70,opacity:0,duration:.8,ease:'power3.out'},17.5);
+tl.from('#url',{scale:.8,opacity:0,duration:.6,ease:'back.out(1.8)'},18.1);
+window.__timelines['main'] = tl;
+</script></body></html>
