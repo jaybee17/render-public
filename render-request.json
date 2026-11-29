@@ -1,6 +1,6 @@
 {
- "project": "intro",
- "note": "channel intro v1, silent",
- "output": "ADS_INTRO_v1",
- "pieces": [ { "id": "intro", "a": 0, "b": 19 } ]
+ "project": "intro2",
+ "note": "channel intro v2, fast montage, silent",
+ "output": "ADS_INTRO_v2",
+ "pieces": [ { "id": "intro2", "a": 0, "b": 16 } ]
 }

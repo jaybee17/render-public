@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=1920, height=1080" /><title>ADS channel intro v2</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@800;900&family=Newsreader:ital,wght@0,500;1,500&display=swap" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+:root{--ink:#0B0A08;--cream:#F4EEDF;--gold:#C9A04A;--gold2:#E0B85A}
+*{box-sizing:border-box}
+body{margin:0;background:#000;font-family:Inter,system-ui,sans-serif}
+#root{position:relative;width:1920px;height:1080px;overflow:hidden;background:var(--ink)}
+.sc{position:absolute;inset:0;overflow:hidden;background:var(--ink)}
+.bgimg{position:absolute;inset:-60px;background-size:cover;background-position:center;filter:blur(40px) brightness(.45)}
+.fg{position:absolute;background-size:cover;background-position:center;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.panel{position:absolute;top:0;height:1080px;width:640px;background-size:cover;background-position:center top;overflow:hidden}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 35%,rgba(0,0,0,.55) 100%)}
+.cap{position:absolute;left:0;right:0;text-align:center;font-weight:900;font-size:176px;line-height:1.02;letter-spacing:-.01em;color:#fff;text-transform:uppercase;
+ text-shadow:0 0 0 #000,-5px -5px 0 #000,5px -5px 0 #000,-5px 5px 0 #000,5px 5px 0 #000,0 10px 30px rgba(0,0,0,.8)}
+.cap .w{display:inline-block;margin:0 .13em}
+.cap .g{color:var(--gold2)}
+.flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#logo{width:340px;height:340px;border-radius:70px;box-shadow:0 0 90px rgba(201,160,74,.55)}
+#brand{font-weight:900;font-size:104px;letter-spacing:.06em;margin-top:40px;color:var(--cream)}
+#brand b{color:var(--gold2)}
+.ctr{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+#cta{font-weight:900;font-size:170px;color:var(--cream);letter-spacing:-.01em}
+#cta i{font-family:Newsreader,Georgia,serif;font-weight:500;color:var(--gold2)}
+#url{font-weight:800;font-size:68px;letter-spacing:.04em;margin-top:40px;padding:20px 60px;border:3px solid var(--gold);border-radius:70px;background:linear-gradient(180deg,#2A2214,#120F09);color:var(--cream)}
+.gl{position:absolute;border-radius:50%;filter:blur(130px);width:1100px;height:750px;background:radial-gradient(circle,#8A6A25,rgba(138,106,37,0) 70%);opacity:.55}
+.card{position:absolute;width:1040px;height:595px;background-size:cover;background-position:center;border-radius:26px;border:3px solid rgba(224,184,90,.75);box-shadow:0 30px 70px rgba(0,0,0,.65)}
+</style></head><body>
+<div id="root" data-composition-id="main" data-width="1920" data-height="1080" data-duration="16">
+
+<!-- S0 logo -->
+<div class="sc" id="s0"><div class="gl" style="left:-300px;top:450px"></div><div class="gl" style="left:1100px;top:-300px"></div>
+ <div class="ctr"><img id="logo" src="assets/logo.png"/><div id="brand">AI DIGITAL <b>SOCIETY</b></div></div></div>
+
+<!-- S1 triptych -->
+<div class="sc" id="s1">
+ <div class="panel" id="p1a" style="left:0;background-image:url(assets/hero-cap-1.png)"></div>
+ <div class="panel" id="p1b" style="left:640px;background-image:url(assets/back-freedom-1.png)"></div>
+ <div class="panel" id="p1c" style="left:1280px;background-image:url(assets/hood-up-1.png)"></div>
+ <div class="shade"></div>
+ <div class="cap" id="c1a" style="top:700px"><span class="w">17+</span><span class="w g">YEARS</span><span class="w">FULL TIME</span></div>
+ <div class="cap" id="c1b" style="top:700px"><span class="w">NO JOB</span><span class="w g">SINCE</span></div>
+</div>
+
+<!-- S2 products -->
+<div class="sc" id="s2">
+ <div class="bgimg" style="background-image:url(assets/content-board.png)"></div>
+ <div class="fg" id="f2" style="left:110px;top:150px;width:1700px;height:763px;background-image:url(assets/content-board.png);border-radius:20px"></div>
+ <div class="shade"></div>
+ <div class="cap" style="top:560px"><span class="w g">30,000+</span><span class="w">PRODUCTS SOLD</span></div>
+</div>
+
+<!-- S3 affiliate -->
+<div class="sc" id="s3">
+ <div class="fg" id="f3" style="inset:0;width:1920px;height:1080px;background-image:url(assets/club-collage.jpg);box-shadow:none"></div>
+ <div class="shade"></div>
+ <div class="cap" style="top:700px"><span class="w g">TOP 3%</span><span class="w">AFFILIATE</span></div>
+</div>
+
+<!-- S4 community -->
+<div class="sc" id="s4">
+ <div class="bgimg" style="background-image:url(assets/cs-reels.jpg)"></div>
+ <div class="fg" id="f4" style="left:110px;top:120px;width:1700px;height:696px;background-image:url(assets/cs-reels.jpg);border-radius:20px"></div>
+ <div class="shade"></div>
+ <div class="cap" style="top:700px"><span class="w g">140K</span><span class="w">FACEBOOK COMMUNITY</span></div>
+</div>
+
+<!-- S5 helpers -->
+<div class="sc" id="s5">
+ <div class="gl" style="left:-300px;top:450px"></div><div class="gl" style="left:1100px;top:-300px"></div>
+ <div class="card" id="k1" style="left:80px;top:90px;background-image:url(assets/content-system-app.jpg)"></div>
+ <div class="card" id="k2" style="left:440px;top:300px;background-image:url(assets/brandbuilder-app.jpg)"></div>
+ <div class="card" id="k3" style="left:800px;top:90px;background-image:url(assets/product-library-app.jpg)"></div>
+ <div class="shade"></div>
+ <div class="cap" id="c5a" style="top:740px"><span class="w g">13</span><span class="w">AI HELPERS</span></div>
+ <div class="cap" id="c5b" style="top:740px"><span class="w">RUNNING MY</span><span class="w g">BUSINESS</span></div>
+</div>
+
+<!-- S6 triptych 2 + cta -->
+<div class="sc" id="s6">
+ <div class="gl" style="left:-300px;top:450px"></div><div class="gl" style="left:1100px;top:-300px"></div>
+ <div class="ctr"><div id="cta">Let's build <i>yours.</i></div><div id="url">aidigitalsociety.com</div></div>
+</div>
+
+<div class="flash" id="fl"></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+const S=[['s0',0,1.6],['s1',1.6,4.6],['s2',4.6,6.6],['s3',6.6,8.6],['s4',8.6,10.6],['s5',10.6,13],['s6',13,16]];
+S.forEach(([id,a,b],i)=>{
+  tl.set('#'+id,{autoAlpha:0},0);
+  tl.set('#'+id,{autoAlpha:1},a);
+  if(i<S.length-1) tl.set('#'+id,{autoAlpha:0},b);
+  if(i>0) tl.fromTo('#fl',{opacity:.55},{opacity:0,duration:.25,ease:'power2.out'},a);
+});
+// split caption words pop
+function pop(sel,t){ tl.from(sel+' .w',{scale:1.6,opacity:0,y:30,duration:.3,ease:'back.out(2)',stagger:.12},t); }
+// S0
+tl.from('#logo',{scale:.3,rotation:-14,opacity:0,duration:.7,ease:'back.out(1.6)'},.1);
+tl.from('#brand',{y:50,opacity:0,duration:.5,ease:'power3.out'},.6);
+// S1
+tl.fromTo('#p1a',{y:-1080},{y:0,duration:.45,ease:'power3.out'},1.6);
+tl.fromTo('#p1b',{y:1080},{y:0,duration:.45,ease:'power3.out'},1.72);
+tl.fromTo('#p1c',{y:-1080},{y:0,duration:.45,ease:'power3.out'},1.84);
+tl.to('#p1a,#p1b,#p1c',{scale:1.08,duration:3,ease:'none'},1.6);
+pop('#c1a',1.95);
+tl.set('#c1a',{opacity:0},3.15);
+tl.set('#c1b',{opacity:0},0); tl.set('#c1b',{opacity:1},3.15);
+tl.from('#c1b .w',{scale:1.6,opacity:0,y:30,duration:.3,ease:'back.out(2)',stagger:.12},3.2);
+// S2
+tl.fromTo('#f2',{scale:1.15,y:60,opacity:0},{scale:1,y:0,opacity:1,duration:.5,ease:'power3.out'},4.6);
+tl.to('#f2',{scale:1.05,duration:2,ease:'none'},5.1);
+pop('#s2',4.85);
+// S3
+tl.fromTo('#f3',{scale:1.25},{scale:1.02,duration:2,ease:'power2.out'},6.6);
+pop('#s3',6.85);
+// S4
+tl.fromTo('#f4',{x:300,opacity:0},{x:0,opacity:1,duration:.5,ease:'power3.out'},8.6);
+tl.to('#f4',{scale:1.05,duration:2,ease:'none'},9.1);
+pop('#s4',8.85);
+// S5
+tl.fromTo('#k1',{x:-700,rotation:-8,opacity:0},{x:0,rotation:-4,opacity:1,duration:.5,ease:'power3.out'},10.6);
+tl.fromTo('#k2',{y:700,rotation:6,opacity:0},{y:0,rotation:3,opacity:1,duration:.5,ease:'power3.out'},10.75);
+tl.fromTo('#k3',{x:700,rotation:8,opacity:0},{x:0,rotation:5,opacity:1,duration:.5,ease:'power3.out'},10.9);
+pop('#c5a',11.0);
+tl.set('#c5a',{opacity:0},11.9);
+tl.set('#c5b',{opacity:0},0); tl.set('#c5b',{opacity:1},11.9);
+tl.from('#c5b .w',{scale:1.6,opacity:0,y:30,duration:.3,ease:'back.out(2)',stagger:.12},11.95);
+// S6
+tl.from('#cta',{y:70,opacity:0,duration:.6,ease:'power3.out'},13.1);
+tl.from('#url',{scale:.8,opacity:0,duration:.5,ease:'back.out(1.8)'},13.6);
+window.__timelines['main'] = tl;
+</script></body></html>
