@@ -1,6 +1,6 @@
 {
  "project": "intro3",
- "note": "intro v3b flash fix",
+ "note": "intro v3c no flash",
  "audio": "audio/intro_audio.wav",
  "output": "ADS_INTRO_v3",
  "pieces": [ { "id": "intro3", "a": 0, "b": 22.68 } ],
