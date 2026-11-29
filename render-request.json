@@ -1,8 +1,8 @@
 {
- "project": "intro3",
- "note": "intro v3c no flash",
+ "project": "intro4",
+ "note": "channel intro v4 collage with voice and music",
  "audio": "audio/intro_audio.wav",
- "output": "ADS_INTRO_v3",
- "pieces": [ { "id": "intro3", "a": 0, "b": 22.68 } ],
- "sheets": [ {"id":"a","t":1.0},{"id":"b","t":3.0},{"id":"c","t":5.7},{"id":"d","t":7.8},{"id":"e","t":10.5},{"id":"f","t":13.5},{"id":"g","t":16.5},{"id":"h","t":18.5},{"id":"i","t":20.5} ]
+ "output": "ADS_INTRO_v4",
+ "pieces": [ { "id": "intro4", "a": 0, "b": 35.28 } ],
+ "sheets": [ {"id":"a","t":1.5},{"id":"b","t":4.0},{"id":"c","t":7.5},{"id":"d","t":10.0},{"id":"e","t":13.0},{"id":"f","t":15.0},{"id":"g","t":17.5},{"id":"h","t":20.5},{"id":"i","t":22.5},{"id":"j","t":26.0},{"id":"k","t":29.0},{"id":"l","t":32.2},{"id":"m","t":34.5} ]
 }
