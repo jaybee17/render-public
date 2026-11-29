@@ -1,6 +1,8 @@
 {
- "project": "intro2",
- "note": "channel intro v2, fast montage, silent",
- "output": "ADS_INTRO_v2",
- "pieces": [ { "id": "intro2", "a": 0, "b": 16 } ]
+ "project": "intro3",
+ "note": "channel intro v3, voice + music",
+ "audio": "audio/intro_audio.wav",
+ "output": "ADS_INTRO_v3",
+ "pieces": [ { "id": "intro3", "a": 0, "b": 22.68 } ],
+ "sheets": [ {"id":"a","t":1.0},{"id":"b","t":3.0},{"id":"c","t":5.7},{"id":"d","t":7.8},{"id":"e","t":10.5},{"id":"f","t":13.5},{"id":"g","t":16.5},{"id":"h","t":18.5},{"id":"i","t":20.5} ]
 }
