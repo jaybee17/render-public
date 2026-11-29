@@ -93,7 +93,7 @@ S.forEach(([id,a,b],i)=>{
   tl.set('#'+id,{autoAlpha:0},0);
   tl.set('#'+id,{autoAlpha:1},a);
   if(i<S.length-1) tl.set('#'+id,{autoAlpha:0},b);
-  if(i>0) tl.fromTo('#fl',{opacity:.55},{opacity:0,duration:.25,ease:'power2.out'},a);
+  if(i>0) tl.fromTo('#fl',{opacity:.55},{opacity:0,duration:.25,ease:'power2.out',immediateRender:false},a);
 });
 function pop(sel,times){ document.querySelectorAll(sel+' .w').forEach((w,i)=>{ const t=times[Math.min(i,times.length-1)]; tl.set(w,{opacity:0},0); tl.fromTo(w,{scale:1.6,opacity:0,y:30},{scale:1,opacity:1,y:0,duration:.3,ease:'back.out(2)'},t); }); }
 // S0
