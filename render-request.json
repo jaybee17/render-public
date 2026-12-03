@@ -1,8 +1,8 @@
 {
  "project": "v68",
- "note": "run1",
+ "note": "run2",
  "audio": "audio/narration_full.wav",
- "output": "VIDEO68_v1",
+ "output": "VIDEO68_v2",
  "pieces": [
   {
    "id": "p01",
