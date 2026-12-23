@@ -1,6 +1,6 @@
 {
  "project": "v91_sample",
- "note": "style sample",
+ "note": "style sample v2",
  "audio": "audio/mix.flac",
  "output": "STYLE_SAMPLE_CLEAN_BOARD",
  "pieces": [
@@ -63,7 +63,7 @@
   },
   {
    "id": "t",
-   "t": 15
+   "t": 14.9
   },
   {
    "id": "t",
@@ -71,7 +71,7 @@
   },
   {
    "id": "t",
-   "t": 20
+   "t": 20.05
   },
   {
    "id": "t",
