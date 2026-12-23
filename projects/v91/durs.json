@@ -1,0 +1,610 @@
+{
+ "gap": 0.15,
+ "section_gap": 0.35,
+ "prompt_pause": 0.5,
+ "total": 723.979,
+ "sum_of_clips": 706.829,
+ "clips": [
+  {
+   "id": 1,
+   "type": "line",
+   "section": "1. HOOK (about 25 seconds)",
+   "start": 0,
+   "dur": 4.248
+  },
+  {
+   "id": 2,
+   "type": "line",
+   "section": "1. HOOK (about 25 seconds)",
+   "start": 4.398,
+   "dur": 4.656
+  },
+  {
+   "id": 3,
+   "type": "line",
+   "section": "1. HOOK (about 25 seconds)",
+   "start": 9.204,
+   "dur": 5.232
+  },
+  {
+   "id": 4,
+   "type": "line",
+   "section": "1. HOOK (about 25 seconds)",
+   "start": 14.586,
+   "dur": 3.864
+  },
+  {
+   "id": "INTRO",
+   "type": "intro",
+   "section": "2. INTRO CLIP",
+   "start": 18.8,
+   "dur": 35.285
+  },
+  {
+   "id": 5,
+   "type": "line",
+   "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+   "start": 54.785,
+   "dur": 7.632
+  },
+  {
+   "id": 6,
+   "type": "line",
+   "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+   "start": 62.567,
+   "dur": 6.264
+  },
+  {
+   "id": 7,
+   "type": "line",
+   "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+   "start": 68.981,
+   "dur": 7.248
+  },
+  {
+   "id": 8,
+   "type": "line",
+   "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+   "start": 76.379,
+   "dur": 5.88
+  },
+  {
+   "id": 9,
+   "type": "line",
+   "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+   "start": 82.409,
+   "dur": 9.48
+  },
+  {
+   "id": 10,
+   "type": "line",
+   "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+   "start": 92.039,
+   "dur": 8.04
+  },
+  {
+   "id": 11,
+   "type": "line",
+   "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+   "start": 100.229,
+   "dur": 8.664
+  },
+  {
+   "id": 12,
+   "type": "line",
+   "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+   "start": 109.043,
+   "dur": 5.472
+  },
+  {
+   "id": 13,
+   "type": "line",
+   "section": "4. STEP ONE: PICK ONE JOB",
+   "start": 114.865,
+   "dur": 2.664
+  },
+  {
+   "id": 14,
+   "type": "line",
+   "section": "4. STEP ONE: PICK ONE JOB",
+   "start": 117.679,
+   "dur": 9.456
+  },
+  {
+   "id": 15,
+   "type": "line",
+   "section": "4. STEP ONE: PICK ONE JOB",
+   "start": 127.285,
+   "dur": 10.248
+  },
+  {
+   "id": 16,
+   "type": "line",
+   "section": "4. STEP ONE: PICK ONE JOB",
+   "start": 137.683,
+   "dur": 8.04
+  },
+  {
+   "id": 17,
+   "type": "line",
+   "section": "4. STEP ONE: PICK ONE JOB",
+   "start": 145.873,
+   "dur": 8.04
+  },
+  {
+   "id": 18,
+   "type": "line",
+   "section": "4. STEP ONE: PICK ONE JOB",
+   "start": 154.063,
+   "dur": 8.04
+  },
+  {
+   "id": 19,
+   "type": "line",
+   "section": "4. STEP ONE: PICK ONE JOB",
+   "start": 162.253,
+   "dur": 4.44
+  },
+  {
+   "id": "p19",
+   "type": "prompt",
+   "section": "4. STEP ONE: PICK ONE JOB",
+   "start": 166.843,
+   "dur": 22.464
+  },
+  {
+   "id": 20,
+   "type": "line",
+   "section": "4. STEP ONE: PICK ONE JOB",
+   "start": 189.807,
+   "dur": 4.032
+  },
+  {
+   "id": 21,
+   "type": "line",
+   "section": "4. STEP ONE: PICK ONE JOB",
+   "start": 193.989,
+   "dur": 4.824
+  },
+  {
+   "id": 22,
+   "type": "line",
+   "section": "5. YOUR FREE GUIDE",
+   "start": 199.163,
+   "dur": 2.832
+  },
+  {
+   "id": 23,
+   "type": "line",
+   "section": "5. YOUR FREE GUIDE",
+   "start": 202.145,
+   "dur": 11.04
+  },
+  {
+   "id": 24,
+   "type": "line",
+   "section": "5. YOUR FREE GUIDE",
+   "start": 213.335,
+   "dur": 4.296
+  },
+  {
+   "id": 25,
+   "type": "line",
+   "section": "6. STEP TWO: THE BRAIN FILE",
+   "start": 217.981,
+   "dur": 2.664
+  },
+  {
+   "id": 26,
+   "type": "line",
+   "section": "6. STEP TWO: THE BRAIN FILE",
+   "start": 220.795,
+   "dur": 8.664
+  },
+  {
+   "id": 27,
+   "type": "line",
+   "section": "6. STEP TWO: THE BRAIN FILE",
+   "start": 229.609,
+   "dur": 6.456
+  },
+  {
+   "id": 28,
+   "type": "line",
+   "section": "6. STEP TWO: THE BRAIN FILE",
+   "start": 236.215,
+   "dur": 6.264
+  },
+  {
+   "id": 29,
+   "type": "line",
+   "section": "6. STEP TWO: THE BRAIN FILE",
+   "start": 242.629,
+   "dur": 9.48
+  },
+  {
+   "id": 30,
+   "type": "line",
+   "section": "6. STEP TWO: THE BRAIN FILE",
+   "start": 252.259,
+   "dur": 5.472
+  },
+  {
+   "id": "p30",
+   "type": "prompt",
+   "section": "6. STEP TWO: THE BRAIN FILE",
+   "start": 257.881,
+   "dur": 26.688
+  },
+  {
+   "id": 31,
+   "type": "line",
+   "section": "6. STEP TWO: THE BRAIN FILE",
+   "start": 285.069,
+   "dur": 6.84
+  },
+  {
+   "id": 32,
+   "type": "line",
+   "section": "6. STEP TWO: THE BRAIN FILE",
+   "start": 292.059,
+   "dur": 6.672
+  },
+  {
+   "id": 33,
+   "type": "line",
+   "section": "6. STEP TWO: THE BRAIN FILE",
+   "start": 298.881,
+   "dur": 7.632
+  },
+  {
+   "id": 34,
+   "type": "line",
+   "section": "7. STEP THREE: THE JOB DESCRIPTION",
+   "start": 306.863,
+   "dur": 3.456
+  },
+  {
+   "id": 35,
+   "type": "line",
+   "section": "7. STEP THREE: THE JOB DESCRIPTION",
+   "start": 310.469,
+   "dur": 9.624
+  },
+  {
+   "id": 36,
+   "type": "line",
+   "section": "7. STEP THREE: THE JOB DESCRIPTION",
+   "start": 320.243,
+   "dur": 8.424
+  },
+  {
+   "id": 37,
+   "type": "line",
+   "section": "7. STEP THREE: THE JOB DESCRIPTION",
+   "start": 328.817,
+   "dur": 8.832
+  },
+  {
+   "id": 38,
+   "type": "line",
+   "section": "7. STEP THREE: THE JOB DESCRIPTION",
+   "start": 337.799,
+   "dur": 11.232
+  },
+  {
+   "id": 39,
+   "type": "line",
+   "section": "7. STEP THREE: THE JOB DESCRIPTION",
+   "start": 349.181,
+   "dur": 3.648
+  },
+  {
+   "id": "p39",
+   "type": "prompt",
+   "section": "7. STEP THREE: THE JOB DESCRIPTION",
+   "start": 352.979,
+   "dur": 27.24
+  },
+  {
+   "id": 40,
+   "type": "line",
+   "section": "7. STEP THREE: THE JOB DESCRIPTION",
+   "start": 380.719,
+   "dur": 7.056
+  },
+  {
+   "id": 41,
+   "type": "line",
+   "section": "7. STEP THREE: THE JOB DESCRIPTION",
+   "start": 387.925,
+   "dur": 8.424
+  },
+  {
+   "id": 42,
+   "type": "line",
+   "section": "7. STEP THREE: THE JOB DESCRIPTION",
+   "start": 396.499,
+   "dur": 7.872
+  },
+  {
+   "id": 43,
+   "type": "line",
+   "section": "7. STEP THREE: THE JOB DESCRIPTION",
+   "start": 404.521,
+   "dur": 6.648
+  },
+  {
+   "id": 44,
+   "type": "line",
+   "section": "7. STEP THREE: THE JOB DESCRIPTION",
+   "start": 411.319,
+   "dur": 7.824
+  },
+  {
+   "id": 45,
+   "type": "line",
+   "section": "7. STEP THREE: THE JOB DESCRIPTION",
+   "start": 419.293,
+   "dur": 6.432
+  },
+  {
+   "id": 46,
+   "type": "line",
+   "section": "8. MY OWN HELPERS",
+   "start": 426.075,
+   "dur": 7.872
+  },
+  {
+   "id": 47,
+   "type": "line",
+   "section": "8. MY OWN HELPERS",
+   "start": 434.097,
+   "dur": 12.84
+  },
+  {
+   "id": 48,
+   "type": "line",
+   "section": "8. MY OWN HELPERS",
+   "start": 447.087,
+   "dur": 17.256
+  },
+  {
+   "id": 49,
+   "type": "line",
+   "section": "8. MY OWN HELPERS",
+   "start": 464.493,
+   "dur": 7.464
+  },
+  {
+   "id": 50,
+   "type": "line",
+   "section": "9. STEP FOUR: THE QUALITY CHECK",
+   "start": 472.307,
+   "dur": 3.048
+  },
+  {
+   "id": 51,
+   "type": "line",
+   "section": "9. STEP FOUR: THE QUALITY CHECK",
+   "start": 475.505,
+   "dur": 7.464
+  },
+  {
+   "id": 52,
+   "type": "line",
+   "section": "9. STEP FOUR: THE QUALITY CHECK",
+   "start": 483.119,
+   "dur": 7.08
+  },
+  {
+   "id": 53,
+   "type": "line",
+   "section": "9. STEP FOUR: THE QUALITY CHECK",
+   "start": 490.349,
+   "dur": 8.448
+  },
+  {
+   "id": 54,
+   "type": "line",
+   "section": "9. STEP FOUR: THE QUALITY CHECK",
+   "start": 498.947,
+   "dur": 5.64
+  },
+  {
+   "id": 55,
+   "type": "line",
+   "section": "9. STEP FOUR: THE QUALITY CHECK",
+   "start": 504.737,
+   "dur": 3.216
+  },
+  {
+   "id": "p55",
+   "type": "prompt",
+   "section": "9. STEP FOUR: THE QUALITY CHECK",
+   "start": 508.103,
+   "dur": 29.256
+  },
+  {
+   "id": 56,
+   "type": "line",
+   "section": "9. STEP FOUR: THE QUALITY CHECK",
+   "start": 537.859,
+   "dur": 6.84
+  },
+  {
+   "id": 57,
+   "type": "line",
+   "section": "9. STEP FOUR: THE QUALITY CHECK",
+   "start": 544.849,
+   "dur": 5.64
+  },
+  {
+   "id": 58,
+   "type": "line",
+   "section": "10. STEP FIVE: YOUR APPROVAL",
+   "start": 550.839,
+   "dur": 3.24
+  },
+  {
+   "id": 59,
+   "type": "line",
+   "section": "10. STEP FIVE: YOUR APPROVAL",
+   "start": 554.229,
+   "dur": 6.456
+  },
+  {
+   "id": 60,
+   "type": "line",
+   "section": "10. STEP FIVE: YOUR APPROVAL",
+   "start": 560.835,
+   "dur": 8.04
+  },
+  {
+   "id": 61,
+   "type": "line",
+   "section": "10. STEP FIVE: YOUR APPROVAL",
+   "start": 569.025,
+   "dur": 4.848
+  },
+  {
+   "id": 62,
+   "type": "line",
+   "section": "10. STEP FIVE: YOUR APPROVAL",
+   "start": 574.023,
+   "dur": 6.432
+  },
+  {
+   "id": 63,
+   "type": "line",
+   "section": "10. STEP FIVE: YOUR APPROVAL",
+   "start": 580.605,
+   "dur": 8.808
+  },
+  {
+   "id": 64,
+   "type": "line",
+   "section": "10. STEP FIVE: YOUR APPROVAL",
+   "start": 589.563,
+   "dur": 6.84
+  },
+  {
+   "id": 65,
+   "type": "line",
+   "section": "11. WHEN TO ADD A SECOND HELPER",
+   "start": 596.753,
+   "dur": 5.64
+  },
+  {
+   "id": 66,
+   "type": "line",
+   "section": "11. WHEN TO ADD A SECOND HELPER",
+   "start": 602.543,
+   "dur": 8.64
+  },
+  {
+   "id": 67,
+   "type": "line",
+   "section": "11. WHEN TO ADD A SECOND HELPER",
+   "start": 611.333,
+   "dur": 11.064
+  },
+  {
+   "id": 68,
+   "type": "line",
+   "section": "11. WHEN TO ADD A SECOND HELPER",
+   "start": 622.547,
+   "dur": 5.616
+  },
+  {
+   "id": 69,
+   "type": "line",
+   "section": "11. WHEN TO ADD A SECOND HELPER",
+   "start": 628.313,
+   "dur": 7.656
+  },
+  {
+   "id": 70,
+   "type": "line",
+   "section": "11. WHEN TO ADD A SECOND HELPER",
+   "start": 636.119,
+   "dur": 9.864
+  },
+  {
+   "id": 71,
+   "type": "line",
+   "section": "12. IF YOU WANT COMPANY",
+   "start": 646.333,
+   "dur": 13.632
+  },
+  {
+   "id": 72,
+   "type": "line",
+   "section": "13. COPY ME",
+   "start": 660.315,
+   "dur": 6.672
+  },
+  {
+   "id": 73,
+   "type": "line",
+   "section": "13. COPY ME",
+   "start": 667.137,
+   "dur": 6.648
+  },
+  {
+   "id": 74,
+   "type": "line",
+   "section": "14. RECAP AND TODAY'S STEP",
+   "start": 674.135,
+   "dur": 1.464
+  },
+  {
+   "id": 75,
+   "type": "line",
+   "section": "14. RECAP AND TODAY'S STEP",
+   "start": 675.749,
+   "dur": 13.872
+  },
+  {
+   "id": 76,
+   "type": "line",
+   "section": "14. RECAP AND TODAY'S STEP",
+   "start": 689.771,
+   "dur": 8.64
+  },
+  {
+   "id": 77,
+   "type": "line",
+   "section": "15. NEXT VIDEO AND CLOSE",
+   "start": 698.761,
+   "dur": 9.24
+  },
+  {
+   "id": 78,
+   "type": "line",
+   "section": "15. NEXT VIDEO AND CLOSE",
+   "start": 708.151,
+   "dur": 5.232
+  },
+  {
+   "id": 79,
+   "type": "line",
+   "section": "15. NEXT VIDEO AND CLOSE",
+   "start": 713.533,
+   "dur": 8.256
+  },
+  {
+   "id": 80,
+   "type": "line",
+   "section": "15. NEXT VIDEO AND CLOSE",
+   "start": 721.939,
+   "dur": 2.04
+  }
+ ],
+ "prompt_clips": [
+  "p19",
+  "p30",
+  "p39",
+  "p55"
+ ]
+}
