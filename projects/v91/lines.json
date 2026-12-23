@@ -1,0 +1,426 @@
+[
+ {
+  "id": 1,
+  "section": "1. HOOK (about 25 seconds)",
+  "text": "Stop building AI agents. At least for now."
+ },
+ {
+  "id": 2,
+  "section": "1. HOOK (about 25 seconds)",
+  "text": "If you are new, a big machine with ten moving parts will wear you out."
+ },
+ {
+  "id": 3,
+  "section": "1. HOOK (about 25 seconds)",
+  "text": "Today you will build something better. One simple helper, with one job."
+ },
+ {
+  "id": 4,
+  "section": "1. HOOK (about 25 seconds)",
+  "text": "And I'll give you four Claude prompts you can copy."
+ },
+ {
+  "id": 5,
+  "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+  "text": "First, what is an agent? Most of the time, people mean AI that does a chain of tasks by itself."
+ },
+ {
+  "id": 6,
+  "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+  "text": "That can be useful. Agents are not bad. But they are not where you start."
+ },
+ {
+  "id": 7,
+  "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+  "text": "Here is the problem. You connect five tools. Something breaks. And you don't know which part broke."
+ },
+ {
+  "id": 8,
+  "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+  "text": "So you spend your whole evening fixing the machine, and your business gets nothing."
+ },
+ {
+  "id": 9,
+  "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+  "text": "Think of learning to ride a bike. You don't start with a motorcycle in traffic. You start with two wheels, on a quiet street."
+ },
+ {
+  "id": 10,
+  "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+  "text": "A simple helper is your quiet street. It is Claude, doing one job for you, the same way, every time."
+ },
+ {
+  "id": 11,
+  "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+  "text": "It has four parts. A brain file. A job description. A quality check. And your approval."
+ },
+ {
+  "id": 12,
+  "section": "3. WHY ONE HELPER BEATS A BIG MACHINE",
+  "text": "That is all. No code. No wires between apps."
+ },
+ {
+  "id": 13,
+  "section": "4. STEP ONE: PICK ONE JOB",
+  "text": "Step one. Pick one job."
+ },
+ {
+  "id": 14,
+  "section": "4. STEP ONE: PICK ONE JOB",
+  "text": "Here is the problem. Beginners want a helper that does everything. Write the posts, answer the emails, plan the month, build the product."
+ },
+ {
+  "id": 15,
+  "section": "4. STEP ONE: PICK ONE JOB",
+  "text": "A helper with ten jobs does all ten badly. Think of a kitchen drawer stuffed with everything. You can never find the one thing you need."
+ },
+ {
+  "id": 16,
+  "section": "4. STEP ONE: PICK ONE JOB",
+  "text": "A good first job has three things. You do it often. It takes you real time. And you can tell if it was done well."
+ },
+ {
+  "id": 17,
+  "section": "4. STEP ONE: PICK ONE JOB",
+  "text": "Here is an example. You teach beginners how to make their first digital guide. Every week, you need short posts."
+ },
+ {
+  "id": 18,
+  "section": "4. STEP ONE: PICK ONE JOB",
+  "text": "So the job is this. Turn one true idea into one short post draft. Not the whole month. One post."
+ },
+ {
+  "id": 19,
+  "section": "4. STEP ONE: PICK ONE JOB",
+  "text": "Not sure which job to pick? Open Claude, and type this."
+ },
+ {
+  "id": "p19",
+  "type": "prompt",
+  "section": "4. STEP ONE: PICK ONE JOB",
+  "text": "I run a small online business with no face on camera. Here is a list of the tasks I do each week, and about how long each one takes me. Pick three that would make a good first job for a simple helper. A good job happens every week, takes real time, and is easy for me to check. Use only what is in my list."
+ },
+ {
+  "id": 20,
+  "section": "4. STEP ONE: PICK ONE JOB",
+  "text": "Claude gives you three choices. You pick one. Just one."
+ },
+ {
+  "id": 21,
+  "section": "4. STEP ONE: PICK ONE JOB",
+  "text": "Step one is done when you can say the job in one short sentence."
+ },
+ {
+  "id": 22,
+  "section": "5. YOUR FREE GUIDE",
+  "text": "Before step two, one quick thing."
+ },
+ {
+  "id": 23,
+  "section": "5. YOUR FREE GUIDE",
+  "text": "If you are brand new to Claude, I made a free guide called Your First Faceless Week. It shows you where to sign in, what to download and what to type, with pictures."
+ },
+ {
+  "id": 24,
+  "section": "5. YOUR FREE GUIDE",
+  "text": "It's free. I email it to you. The link is in the description."
+ },
+ {
+  "id": 25,
+  "section": "6. STEP TWO: THE BRAIN FILE",
+  "text": "Step two. The brain file."
+ },
+ {
+  "id": 26,
+  "section": "6. STEP TWO: THE BRAIN FILE",
+  "text": "Here is the problem. Every new chat can start without knowing your business. So you get words that could belong to anybody."
+ },
+ {
+  "id": 27,
+  "section": "6. STEP TWO: THE BRAIN FILE",
+  "text": "Think of a new person who starts work on Monday. If nobody tells them anything, they have to guess."
+ },
+ {
+  "id": 28,
+  "section": "6. STEP TWO: THE BRAIN FILE",
+  "text": "A brain file is the welcome page you hand them. It is one simple page about your business."
+ },
+ {
+  "id": 29,
+  "section": "6. STEP TWO: THE BRAIN FILE",
+  "text": "It holds five things. Who you help. The problem you help with. What you offer. How you talk. And your true facts."
+ },
+ {
+  "id": 30,
+  "section": "6. STEP TWO: THE BRAIN FILE",
+  "text": "You don't need to write it alone. Let Claude interview you. Type this."
+ },
+ {
+  "id": "p30",
+  "type": "prompt",
+  "section": "6. STEP TWO: THE BRAIN FILE",
+  "text": "Help me write a brain file for my online business. Interview me one question at a time, and wait for my answer. Ask about who I help, the problem they have, what I offer, how I talk, words I never use, and facts about me that are true. When we are done, put it all on one page. Use only my answers. If something is missing, write the word MISSING next to it."
+ },
+ {
+  "id": 31,
+  "section": "6. STEP TWO: THE BRAIN FILE",
+  "text": "Look. Claude asks you one question at a time. Answer like you are talking to a friend."
+ },
+ {
+  "id": 32,
+  "section": "6. STEP TWO: THE BRAIN FILE",
+  "text": "Then read the page. Fix anything that sounds wrong. And save it on your computer."
+ },
+ {
+  "id": 33,
+  "section": "6. STEP TWO: THE BRAIN FILE",
+  "text": "Leave out private things. No passwords. No card numbers. Nothing private about your customers."
+ },
+ {
+  "id": 34,
+  "section": "7. STEP THREE: THE JOB DESCRIPTION",
+  "text": "Step three. Write the job down."
+ },
+ {
+  "id": 35,
+  "section": "7. STEP THREE: THE JOB DESCRIPTION",
+  "text": "Here is the problem. Most people type one quick line, like \"write me a post.\" Then they are upset with what comes back."
+ },
+ {
+  "id": 36,
+  "section": "7. STEP THREE: THE JOB DESCRIPTION",
+  "text": "Think of ordering a gift online. If the box has no address, it cannot arrive. Your helper needs the address too."
+ },
+ {
+  "id": 37,
+  "section": "7. STEP THREE: THE JOB DESCRIPTION",
+  "text": "A job description has four lines. The job. What I give you. What you give me. And what you never do."
+ },
+ {
+  "id": 38,
+  "section": "7. STEP THREE: THE JOB DESCRIPTION",
+  "text": "For our example, I give one true idea. I get one short post, with a question at the end. And never any made up facts."
+ },
+ {
+  "id": 39,
+  "section": "7. STEP THREE: THE JOB DESCRIPTION",
+  "text": "Type this, with your brain file attached."
+ },
+ {
+  "id": "p39",
+  "type": "prompt",
+  "section": "7. STEP THREE: THE JOB DESCRIPTION",
+  "text": "I attached my brain file. I want you to be a helper with one job: turn one true idea from me into one short post draft. Write a job description for this helper with four parts. The job. What I will give you. What you will give back. What you must never do. Do not invent facts, numbers, results or stories. Ask me a question if something is unclear. Keep it under one page."
+ },
+ {
+  "id": 40,
+  "section": "7. STEP THREE: THE JOB DESCRIPTION",
+  "text": "Read it slowly. Change any line you don't like. Then save it as your second page."
+ },
+ {
+  "id": 41,
+  "section": "7. STEP THREE: THE JOB DESCRIPTION",
+  "text": "Now, where do these two pages live? In Claude, make a new project. Give it a name, and say what it is for."
+ },
+ {
+  "id": 42,
+  "section": "7. STEP THREE: THE JOB DESCRIPTION",
+  "text": "Then add your two files. Now every new chat in that project can read them. You don't start from zero anymore."
+ },
+ {
+  "id": 43,
+  "section": "7. STEP THREE: THE JOB DESCRIPTION",
+  "text": "Give it one idea. Get one draft. Try it three times, with three different ideas."
+ },
+ {
+  "id": 44,
+  "section": "7. STEP THREE: THE JOB DESCRIPTION",
+  "text": "If the same thing is wrong each time, don't fix it by hand. Fix the job description. Add one clear line."
+ },
+ {
+  "id": 45,
+  "section": "7. STEP THREE: THE JOB DESCRIPTION",
+  "text": "That is how a helper gets better. Not with more tools. With clearer words."
+ },
+ {
+  "id": 46,
+  "section": "8. MY OWN HELPERS",
+  "text": "Now, you may know that I have thirteen AI helpers. So let me be clear. Thirteen is not your starting line."
+ },
+ {
+  "id": 47,
+  "section": "8. MY OWN HELPERS",
+  "text": "I know what too much feels like. I was a rural mail carrier. Then I ran an agency for about seven years. I worked eighty hour weeks. I burned out, and I closed it."
+ },
+ {
+  "id": 48,
+  "section": "8. MY OWN HELPERS",
+  "text": "I've worked for myself, full time, for over seventeen years. No job since. I've sold over thirty thousand digital products. I'm a top three percent affiliate, with a Facebook community of a hundred and forty thousand people."
+ },
+ {
+  "id": 49,
+  "section": "8. MY OWN HELPERS",
+  "text": "And what I learned is this. A small thing you understand beats a big thing you are scared to touch."
+ },
+ {
+  "id": 50,
+  "section": "9. STEP FOUR: THE QUALITY CHECK",
+  "text": "Step four. The quality check."
+ },
+ {
+  "id": 51,
+  "section": "9. STEP FOUR: THE QUALITY CHECK",
+  "text": "Here is the problem. A draft can sound smooth and still be wrong. And smooth words are easy to trust."
+ },
+ {
+  "id": 52,
+  "section": "9. STEP FOUR: THE QUALITY CHECK",
+  "text": "Think of spell check on an order form. It can catch a typo. It cannot tell you that you typed the wrong address."
+ },
+ {
+  "id": 53,
+  "section": "9. STEP FOUR: THE QUALITY CHECK",
+  "text": "So your helper checks its own work first, with four questions. Is every fact from me? Is it easy to follow?"
+ },
+ {
+  "id": 54,
+  "section": "9. STEP FOUR: THE QUALITY CHECK",
+  "text": "Does it sound like the way I talk? And does it promise anything I can't promise?"
+ },
+ {
+  "id": 55,
+  "section": "9. STEP FOUR: THE QUALITY CHECK",
+  "text": "Type this, right after you get a draft."
+ },
+ {
+  "id": "p55",
+  "type": "prompt",
+  "section": "9. STEP FOUR: THE QUALITY CHECK",
+  "text": "Before I read this draft, check it. Answer each question with yes or no, and show me the line. One, is every fact in it from my brain file or my idea? Two, is any line hard to understand? Three, does any line break the way I talk? Four, does it promise a result? Then list every claim I should check myself. Do not rewrite anything until I say so."
+ },
+ {
+  "id": 56,
+  "section": "9. STEP FOUR: THE QUALITY CHECK",
+  "text": "This is a helpful second look. It is not a guarantee. AI can miss its own mistake."
+ },
+ {
+  "id": 57,
+  "section": "9. STEP FOUR: THE QUALITY CHECK",
+  "text": "Which is why there is one more part. And it is the most important one."
+ },
+ {
+  "id": 58,
+  "section": "10. STEP FIVE: YOUR APPROVAL",
+  "text": "Step five. Your approval."
+ },
+ {
+  "id": 59,
+  "section": "10. STEP FIVE: YOUR APPROVAL",
+  "text": "It is tempting to let the machine post by itself, so you never have to look. But it is your name on it."
+ },
+ {
+  "id": 60,
+  "section": "10. STEP FIVE: YOUR APPROVAL",
+  "text": "Think of the send button, on an email to your whole list. Once you press it, you cannot pull it back."
+ },
+ {
+  "id": 61,
+  "section": "10. STEP FIVE: YOUR APPROVAL",
+  "text": "So here is my rule. Nothing goes out until I've read it."
+ },
+ {
+  "id": 62,
+  "section": "10. STEP FIVE: YOUR APPROVAL",
+  "text": "I use Blotato to schedule my posts. But reading comes first. Scheduling comes after."
+ },
+ {
+  "id": 63,
+  "section": "10. STEP FIVE: YOUR APPROVAL",
+  "text": "So read your draft out loud. Then pick one of three. Approve it. Change it. Or throw it away."
+ },
+ {
+  "id": 64,
+  "section": "10. STEP FIVE: YOUR APPROVAL",
+  "text": "All three are fine. Throwing one away is not failing. It is you, doing your job as the boss."
+ },
+ {
+  "id": 65,
+  "section": "11. WHEN TO ADD A SECOND HELPER",
+  "text": "Now the part most people skip. When do you add a second helper?"
+ },
+ {
+  "id": 66,
+  "section": "11. WHEN TO ADD A SECOND HELPER",
+  "text": "Only when the first one saves you time every week. Not once. Not on the exciting first day. Every week."
+ },
+ {
+  "id": 67,
+  "section": "11. WHEN TO ADD A SECOND HELPER",
+  "text": "So test it. Write down how long the job takes you by hand. Then write down how long it takes with your helper, with your reading and fixing included."
+ },
+ {
+  "id": 68,
+  "section": "11. WHEN TO ADD A SECOND HELPER",
+  "text": "Is it faster, week after week? Good. You have earned helper number two."
+ },
+ {
+  "id": 69,
+  "section": "11. WHEN TO ADD A SECOND HELPER",
+  "text": "Is it not faster? Then don't add anything. Fix the first one, or pick a better job."
+ },
+ {
+  "id": 70,
+  "section": "11. WHEN TO ADD A SECOND HELPER",
+  "text": "And when you do add one, build it the same way. Same brain file. A new job description. The same check. Your approval."
+ },
+ {
+  "id": 71,
+  "section": "12. IF YOU WANT COMPANY",
+  "text": "If you would like someone to walk beside you, I have a free challenge, called The No-Face AI Challenge. A new round starts every Monday. No camera needed. The link is in the description."
+ },
+ {
+  "id": 72,
+  "section": "13. COPY ME",
+  "text": "One honest note. The voice you hear is an AI version of my own voice. And I tell you so."
+ },
+ {
+  "id": 73,
+  "section": "13. COPY ME",
+  "text": "Copy me. Do exactly what I'm doing. I don't mind. Then make it yours."
+ },
+ {
+  "id": 74,
+  "section": "14. RECAP AND TODAY'S STEP",
+  "text": "Let's go over it."
+ },
+ {
+  "id": 75,
+  "section": "14. RECAP AND TODAY'S STEP",
+  "text": "One. Pick one job. Two. Make your brain file. Three. Write the job description. Four. Run the quality check. Five. Read it, and approve it yourself."
+ },
+ {
+  "id": 76,
+  "section": "14. RECAP AND TODAY'S STEP",
+  "text": "Today, do only step one. Write down your weekly tasks, and circle one. That is enough for today."
+ },
+ {
+  "id": 77,
+  "section": "15. NEXT VIDEO AND CLOSE",
+  "text": "If you are still wondering what your business even is, watch this one next. It shows the simplest way to start a faceless business. It's on your screen now."
+ },
+ {
+  "id": 78,
+  "section": "15. NEXT VIDEO AND CLOSE",
+  "text": "If this helped you, hit the like button, and subscribe so you don't miss the next video."
+ },
+ {
+  "id": 79,
+  "section": "15. NEXT VIDEO AND CLOSE",
+  "text": "And tell me in the comments. What is the one job you would give your first helper? I read every single one, myself."
+ },
+ {
+  "id": 80,
+  "section": "15. NEXT VIDEO AND CLOSE",
+  "text": "I'll see you in the next one."
+ }
+]
