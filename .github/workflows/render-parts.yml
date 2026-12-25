@@ -1,0 +1,93 @@
+name: render-parts
+on:
+  push:
+    branches: [main]
+    paths: ['render-parts.json']
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+      project: ${{ steps.m.outputs.project }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: render-parts.json, sparse-checkout-cone-mode: false }
+      - id: m
+        run: |
+          echo "matrix=$(jq -c '{piece: .pieces}' render-parts.json)" >> "$GITHUB_OUTPUT"
+          echo "project=$(jq -r '.project' render-parts.json)" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: 'projects/${{ needs.plan.outputs.project }}' }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: tools and fonts
+        run: |
+          echo ttf-mscorefonts-installer msttcorefonts/accepted-mscorefonts-eula select true | sudo debconf-set-selections
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-noto-color-emoji ttf-mscorefonts-installer || sudo apt-get install -y -qq ffmpeg fonts-liberation
+          fc-cache -f
+      - name: render piece
+        working-directory: projects/${{ needs.plan.outputs.project }}
+        run: |
+          cp pages/${{ matrix.piece.part }}.html index.html && rm -rf pages
+          npx -y hyperframes@0.9.36 telemetry disable || true
+          npx -y hyperframes@0.9.36 browser ensure
+          O="$GITHUB_WORKSPACE/out"; mkdir -p "$O"; R=/tmp/raw.mp4
+          for try in 1 2; do
+            timeout 45m npx -y hyperframes@0.9.36 render --start ${{ matrix.piece.a }} --end ${{ matrix.piece.b }} -f 30 -w auto --quiet -o "$R" . && break
+            echo "try $try failed"; rm -f "$R"
+          done
+          [ -f "$R" ] || exit 1
+          N=$(python3 -c "print(round((${{ matrix.piece.b }}-${{ matrix.piece.a }})*30))")
+          ffmpeg -y -loglevel error -i "$R" -an -vf "fps=30,tpad=stop_mode=clone:stop_duration=1" -frames:v $N -c:v libx264 -preset medium -crf 20 -maxrate 5M -bufsize 10M -pix_fmt yuv420p -g 60 -video_track_timescale 15360 "$O/${{ matrix.piece.id }}.mp4"
+          echo "${{ matrix.piece.id }} want $N raw $(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 "$R") got $(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 "$O/${{ matrix.piece.id }}.mp4")" | tee "$O/${{ matrix.piece.id }}.frames.txt"
+          ffmpeg -hide_banner -nostats -i "$R" -vf "freezedetect=n=0.003:d=3" -an -f null - 2>&1 | grep freeze_ | sed "s/^/${{ matrix.piece.part }} +${{ matrix.piece.a }} /" > "$O/${{ matrix.piece.id }}.freeze.txt" || true
+          for x in ${{ matrix.piece.sheet }}; do id=${x%%:*}; t=${x##*:}; ffmpeg -y -loglevel error -ss "$t" -i "$R" -frames:v 1 -vf "scale=640:360,drawtext=text='$id':x=8:y=6:fontsize=20:fontcolor=white:box=1:boxcolor=black@0.6" -q:v 3 "$O/f_${id}_$(printf '%06.2f' $t).jpg" </dev/null; done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: piece-${{ matrix.piece.id }}
+          path: out/*
+          retention-days: 2
+  publish:
+    needs: [plan, render]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: 'projects/${{ needs.plan.outputs.project }}/audio' }
+      - uses: actions/download-artifact@v4
+        with: { path: got, merge-multiple: true }
+      - name: join, add sound, check sheets, push
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          P="projects/$(jq -r '.project' render-parts.json)"; NAME=$(jq -r '.output' render-parts.json); mkdir pub
+          : > list.txt
+          for id in $(jq -r '.pieces[].id' render-parts.json); do
+            [ -f "got/$id.mp4" ] && echo "file '$PWD/got/$id.mp4'" >> list.txt || echo "MISSING PIECE $id" | tee -a pub/MISSING.txt
+          done
+          cat got/*.frames.txt > pub/FRAMES.txt || true
+          cat got/*.freeze.txt > pub/FREEZE.txt || true
+          : > alist.txt; for k in $(jq -r '.parts[]' render-parts.json); do echo "file '$PWD/$P/audio/$k.flac'" >> alist.txt; done
+          ffmpeg -y -loglevel error -f concat -safe 0 -i alist.txt -c:a pcm_s16le all.wav
+          ffmpeg -y -loglevel error -f concat -safe 0 -i list.txt -i all.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart "$NAME.mp4"
+          ffprobe -v error -show_entries stream=codec_type,duration -of csv=p=0 "$NAME.mp4" | tee pub/DURATION.txt; ls -l "$NAME.mp4" | tee -a pub/DURATION.txt
+          ffmpeg -hide_banner -nostats -i all.wav -af ebur128=peak=true -f null - 2>&1 | grep -E "^\s+I:|Peak:" | tail -2 | tee pub/LOUDNESS.txt
+          n=0; for f in $(ls got/f_*.jpg | sort); do n=$((n+1)); cp "$f" "$(printf 't_%04d.jpg' $n)"; done; i=0
+          for s in $(seq 0 24 $((n-1))); do i=$((i+1)); ffmpeg -y -loglevel error -start_number $((s+1)) -i t_%04d.jpg -frames:v 1 -vf "tile=4x6" -q:v 4 "pub/$(printf 'sheet_%02d.jpg' $i)"; done
+          sha256sum "$NAME.mp4" > "pub/$NAME.sha256"
+          cd pub; git init -q -b out; git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"; git config http.postBuffer 524288000
+          U="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git add . && git commit -q -m "run ${{ github.run_number }} checks"; split -b 90M -d "../$NAME.mp4" "$NAME.mp4.part_"; ls "$NAME".mp4.part_* > PARTS.txt
+          L=$(ls "$NAME".mp4.part_*); c=0; for f in $L; do git add "$f"; c=$((c+1)); if [ $((c%8)) = 0 ]; then git commit -q -m "parts $c"; git push -q -f "$U" out:out-build; fi; done
+          git add . ; git commit -q -m "render-parts run ${{ github.run_number }}" ; git push -q -f "$U" out:out-build; git push -f "$U" out
